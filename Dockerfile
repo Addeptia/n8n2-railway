@@ -1,1 +1,3 @@
 FROM n8nio/n8n:2.0.0
+
+EXPOSE 5678
